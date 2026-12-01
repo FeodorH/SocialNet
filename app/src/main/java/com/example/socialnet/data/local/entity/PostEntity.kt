@@ -8,7 +8,8 @@ import androidx.room.PrimaryKey
     tableName = "posts",
     indices = [
         Index("authorId"),
-        Index("createdAtEpochMillis")
+        Index("createdAtEpochMillis"),
+        Index("cachedAt")
     ]
 )
 data class PostEntity(

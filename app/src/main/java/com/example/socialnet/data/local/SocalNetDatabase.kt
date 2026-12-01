@@ -17,7 +17,7 @@ import com.example.socialnet.data.local.entity.UserEntity
         UserEntity::class,
         SubscriptionEntity::class
     ],
-    version = 1,
+    version = 2,
     exportSchema = false
 )
 @TypeConverters(Converters::class)

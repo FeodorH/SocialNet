@@ -1,9 +1,15 @@
 package com.example.socialnet.data.local.entity
 
 import androidx.room.Entity
+import androidx.room.Index
 import androidx.room.PrimaryKey
 
-@Entity(tableName = "users")
+@Entity(
+    tableName = "users",
+    indices = [
+        Index("cachedAt")
+    ]
+)
 data class UserEntity(
     @PrimaryKey val id: String,
     val email: String,

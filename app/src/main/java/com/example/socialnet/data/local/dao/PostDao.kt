@@ -40,9 +40,6 @@ interface PostDao {
     @Query("DELETE FROM posts WHERE id = :postId")
     suspend fun deletePost(postId: String)
 
-    @Query("DELETE FROM posts WHERE cachedAt < :threshold")
-    suspend fun clearOldCache(threshold: Long)
-
     @Query("""
     UPDATE posts 
     SET authorName = :name, authorAvatarUrl = :avatarUrl
